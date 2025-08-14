@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, lightgreen, lightblue);
+    color: purple;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: violet; 
+    font-size: 2.5em; 
+}
+
+
+.container {
+    text-align: center;
+    background: black; 
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.input-box {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;  
+    width: 200px;
+    background-color: aqua;
+    color:darkblue;
+    height:20px;
+}
+
+.input-box::placeholder {
+    font-size:1.1em;
+    color: blueviolet; 
+}
+
+.weather-button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 5px;
+    background-color: blueviolet;
+    color:yellow;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.weather-button:hover {
+    background-color: white;
+}
+
+.weather-info p {
+    color:burlywood;
+    margin: 10px 0;
+    font-size: 1.2em;
+}
